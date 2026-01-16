@@ -97,4 +97,10 @@
     "vitest": "^3.0.5",
     "web-vitals": "^4.2.4"
   }
+
+  "scripts": {
+  "build": "bunx --bun run build",
+  "start": "bunx --bun run start"
+}
+
 }
